@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", system-ui, sans-serif;
+  --font-kannada: "Noto Sans Kannada", sans-serif;
+  --color-brand: #c2410c;       /* warm saffron-orange */
+  --color-brand-dark: #9a3412;
+  --color-cream: #fffaf3;
+}
+
+body {
+  @apply bg-cream text-stone-800 font-sans;
+}
